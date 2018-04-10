@@ -8,7 +8,7 @@ Về hình thức, hầu hết các mặt hàng nhái, hàng giả này trông k
 Chúng ta có thể căn cứ vào tem dán trên sản phẩm chống hàng Giả mà công ty nhập từ Hàn Quốc về, hàng thật tem nằm phía trong mặt trên của sản phẩm, có ký tên nhân viên bán hàng và có logo của công ty. Lõi ruột [đệm Everon](https://demxinh.vn/category/dem-lo-xo/dem-lo-xo-everon/) có dập chữ nổi Everon, các sản phẩm khác thì có chữ chìm gần sát vị trí dấu đỏ của công ty, khóa kéo của bất kỳ sản phẩm nào cũng dập chữ Everon rõ ràng và có phiếu bảo hành.
 ![nhan biet chan ga goi dem that gia](http://sv1.upsieutoc.com/2018/04/09/nhan-biet-chan-ga-goi-dem-that-gia-1.jpg)
 ## Chăn ga gối đệm Chính Hãng của Hanvico
- Các sản phẩm của Hanvico đều được gắn logo biểu tượng của công ty trên một góc của sản phẩm. Các chi tiết khác như bao bì luôn thậm chí đầu khóa kéo trên gối, chăn, đệm đều có logo và tên [thương hiệu Hanvico](hanvico.org) dập nổi rõ ràng.
+ Các sản phẩm của Hanvico đều được gắn logo biểu tượng của công ty trên một góc của sản phẩm. Các chi tiết khác như bao bì luôn thậm chí đầu khóa kéo trên gối, chăn, đệm đều có logo và tên [thương hiệu Hanvico](https://hanvico.org/) dập nổi rõ ràng.
 Đối với sản phẩm đệm Hanvico đều có phiếu bảo hành cộng tem chống hàng giả do chính Bộ Công an cấp trên tem có số serial màu đỏ, phát quang, không thể bóc ra nguyên vẹn được. Quý khách có thể kiểm tra bằng cách hơ nhẹ tem trên lửa chũ sẽ bị mờ đi khi nguội sẽ hiện trở lại.
 ### Nhận biết đệm Kymdan chính hãng
 Đối với đệm Kymdan thì mã số ghi trên phiếu bảo hành phải trùng với mã số ghi trên thành của đệm, có dập chữ nổi Kymdan ở mép đệm
