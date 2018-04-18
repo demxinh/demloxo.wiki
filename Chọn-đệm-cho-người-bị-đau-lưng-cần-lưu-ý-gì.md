@@ -7,7 +7,7 @@ Lựa chọn một chiếc đệm phù hợp với cơ thể của người dùn
 Một chiếc đệm tốt có thể hỗ trợ cho tư thế ngủ của bạn, sắp xếp theo đường cong tự nhiên của cột sống. Giúp nâng đỡ cơ thể giúp bệnh nhân tránh được tình trạng đau lưng, đau cơ, xương khớp nghiêm trọng nhất là vào mỗi buổi sáng khi thức dậy. 
 >Xem thêm:[Tạo phòng ngủ quyến rũ và cuốn hút hơn](https://www.linkedin.com/pulse/tao-phong-ngu-quyen-ru-va-cuon-hut-hon-sy-nguyen/)
 
--  Cần biết khi nào nên thay đệm mới
+### -  Cần biết khi nào nên thay đệm mới
 Đối với những người bị đau lưng thì việc nằm một chiếc đệm bị lún ở giữa hoặc tại nhiều vị trí sẽ khiến cho họ có cảm giác không thoải mái khi nằm lên, cùng với việc cơ thể sẽ không được điều chỉnh tư thế tốt nhất. Hãy thay cho họ một chiếc đệm mới.
 ### - Tìm hiểu thành phần vật lý của đệm
 Mỗi người có một sở thích khác nhau, nhưng đối với người bị đau lưng không nên lựa chọn cho họ những chiếc đệm có bệ mặt quá cứng, nên lựa chọn các loại đệm lò xo  vì đối với [đệm lò xo cao cấp](https://demxinh.vn/category/dem-lo-xo/) thì những chiếc lò xo bên trong đệm giúp hỗ trợ cho lưng người bị đau khi nằm. 
